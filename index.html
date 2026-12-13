@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GS Paradise Tropical-369 · Menu</title>
+<meta name="claude:search" content="Menu digital de restaurante em página única, com pequeno-almoço, snacks, petiscos, carnes, pratos do mar e tábuas para partilhar, com preços em kwanzas. Tem pesquisa e navegação por categorias. Estilo escuro, elegante e moderno, pensado para abrir por QR code no telemóvel. Também conhecido como cardápio digital.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=DM+Sans:wght@400;500&display=swap">
+<style>
+:root{--bg:#0a1b1f;--surf:#102a2f;--line:#23454b;--tx:#eef5f2;--mut:#8fa9a5;--gold:#e6b04a;--coral:#ff7a59;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.5 "DM Sans",system-ui,sans-serif}
+header{padding:56px 22px 28px;max-width:720px;margin:0 auto;position:relative}
+.brand{font:700 clamp(44px,13vw,76px)/.92 "Bricolage Grotesque",sans-serif;letter-spacing:-.03em;margin:0}
+.brand span{display:block;color:var(--gold)}
+.sub{color:var(--mut);margin:18px 0 0;max-width:34ch}
+.sun{position:absolute;right:-60px;top:20px;width:210px;height:210px;border-radius:50%;background:radial-gradient(circle at 35% 35%,var(--coral),var(--gold) 60%,transparent 62%);opacity:.9;filter:blur(.5px);z-index:0}
+header>*{position:relative;z-index:1}
+nav{position:sticky;top:0;z-index:10;background:var(--bg);padding:calc(env(safe-area-inset-top,0px) + 10px) 0 10px;border-bottom:1px solid var(--line)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:0 22px;max-width:720px;margin:0 auto;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chips a{flex:none;color:var(--tx);text-decoration:none;font-weight:500;font-size:14px;padding:8px 14px;border:1px solid var(--line);border-radius:99px;background:var(--surf)}
+.chips a:hover,.chips a:focus-visible{border-color:var(--gold);outline:none}
+.chips a.on{background:var(--gold);border-color:var(--gold);color:#1a1405}
+.search{max-width:720px;margin:10px auto 0;padding:0 22px}
+.search input{width:100%;padding:12px 16px;border-radius:12px;border:1px solid var(--line);background:var(--surf);color:var(--tx);font:inherit}
+.search input:focus-visible{outline:2px solid var(--gold);outline-offset:1px}
+main{max-width:720px;margin:0 auto;padding:8px 22px 40px}
+section{padding-top:40px}
+h2{font:700 30px/1.1 "Bricolage Grotesque",sans-serif;letter-spacing:-.02em;margin:0 0 6px}
+.note{color:var(--mut);font-size:14px;margin:0 0 14px}
+ul{list-style:none;margin:0;padding:0}
+li{display:flex;align-items:baseline;gap:10px;padding:11px 0}
+li .n{flex:0 1 auto}
+li .d{flex:1;border-bottom:1px dotted var(--line);transform:translateY(-4px);min-width:16px}
+li .p{flex:none;font-weight:500;color:var(--gold);font-variant-numeric:tabular-nums}
+.big li{padding:16px 18px;margin:8px 0;background:var(--surf);border-radius:14px;border:1px solid var(--line)}
+.big li .n{font:700 18px "Bricolage Grotesque",sans-serif}
+.empty{display:none;color:var(--mut);padding:40px 0;text-align:center}
+footer{max-width:720px;margin:0 auto;padding:30px 22px 48px;border-top:1px solid var(--line);color:var(--mut);font-size:14px}
+footer b{color:var(--tx);font-weight:500}
+footer a{color:var(--gold)}
+</style>
+</head>
+<body>
+<header>
+<div class="sun" aria-hidden="true"></div>
+<h1 class="brand">GS Paradise<span>Tropical-369</span></h1>
+<p class="sub">Qualidade e sabor que fazem a diferença.</p>
+</header>
+<nav aria-label="Categorias"><div class="chips" id="chips"></div>
+<div class="search"><input id="q" type="search" placeholder="Pesquisar no menu…" aria-label="Pesquisar no menu"></div></nav>
+<main id="menu"></main>
+<p class="empty" id="empty" style="max-width:720px;margin:0 auto">Nenhum prato encontrado. Tente outra palavra.</p>
+<footer>
+<b>Largo do Pioneiro n.º 27 R/C, Benguela, Angola</b><br>
+Telemóvel: <a href="tel:+244947000707">947 000 707</a> / <a href="tel:+244946133543">946 133 543</a><br>
+NIF: 004789937BA046<br>Elaborado por Quintas Mendonça – <a href="tel:+244944843731">944 843 731</a><br>Preços em kwanzas (Kz).
+</footer>
+<script>
+var D=[
+["pa","Pequeno-almoço","",[["Sopa do Dia",1400],["Caldo",4000],["Infusão de Camomila",600],["Infusão de Caxinde",500],["Chá de Limão",700],["Chá de Hortelã",700],["Chá de Morango",700],["Leite simples",1000],["Galão",1300],["Café Expresso",1200]]],
+["sn","Snacks e foods","",[["Sandes de Ovo",800],["Sandes do Exagero Simples",1500],["Sandes do Exagero Composta",2000],["Sandes de Chour",1000],["Omelete no Prato com Batata",3000],["Tosta de Queijo e Fiambre",2900],["Prego no Pão",2900],["Bifana no Pão",3000],["Bifana no Prato",4300],["Hambúrguer simples",2500],["Hambúrguer Composta",3500],["Cachorro Quente",2000]]],
+["en","Entradas e petiscos","",[["Pinchos",3000],["Frango a Passarinho",4000],["Frango a Cebolado",3800],["Choquinho Frito",5000],["Pica Pau novilho",4500],["Azinha Picante",4000],["Dobradinha à moda tradicional",3500]]],
+["gr","Petiscos grelhados","",[["Picanha Grelhada",4500],["Mão de Vaca Estufada",4000],["Moela",3000],["Chouriço Salteado com Cebolas",2300],["Peixe Grelhado na Brasa com salada",3500]]],
+["ra","Petiscos rápidos","",[["Banana Frita",600],["Jinguba com Sal",500],["Jinguba sem Sal",500],["Salgadinho",700]]],
+["tb","Tábuas para partilhar","Ideais para a mesa toda.",[["Tábua Mista de Carne Grande",19000],["Tábua de Carne Média",16000],["Tábua de Mariscos Grande",40000]],1],
+["ca","Carnes","",[["Arroz de Peito Alto e Batatas",5000],["Arroz de Açafrão e Feijão Preto",5600],["Bitoque",5600],["Rancho Tradicional",4000],["Churrasco de Galinha Nua",6000],["Churrasco de Galinha Nacional",8000],["Funje com Muamba de Galinha",5000],["Jardineira de Carne com Arroz de Salsa",5700],["Cabidela com Funje e Legumes ou Arroz",5500],["Funje com Peito Alto, Feijão e Verduras",5500],["Composto de Frango com Batata e Saladas",5000],["Arroz Malandro com Frango Grelhado na Brasa e Salada",7000],["Funje com Tiras de Porco Grelhadas e Legumes",5800],["Feijoada com Arroz Branco",5000]]],
+["mar","Pratos e sabores do mar","",[["Funje com Calulu",4600],["Mufete Tradicional",4000],["Arroz de Legumes com Peixe Grelhado",5000],["Cozido com Peixe Grelhado na Brasa com Legumes Salteados",6000],["Filete de Peixe à moda feitosa",5500]]]
+];
+var m=document.getElementById("menu"),c=document.getElementById("chips");
+function f(n){return n.toString().replace(/\B(?=(\d{3})+(?!\d))/g,".")+" Kz"}
+D.forEach(function(s){
+var a=document.createElement("a");a.href="#"+s[0];a.textContent=s[1];a.dataset.id=s[0];c.appendChild(a);
+var e=document.createElement("section");e.id=s[0];if(s[4])e.className="big";
+e.innerHTML="<h2>"+s[1]+"</h2>"+(s[2]?'<p class="note">'+s[2]+"</p>":"")+"<ul>"+s[3].map(function(i){return'<li data-s="'+i[0].toLowerCase()+'"><span class="n">'+i[0]+'</span><span class="d"></span><span class="p">'+f(i[1])+"</span></li>"}).join("")+"</ul>";
+m.appendChild(e)});
+var q=document.getElementById("q");
+q.addEventListener("input",function(){var v=q.value.trim().toLowerCase(),any=false;
+m.querySelectorAll("section").forEach(function(s){var h=0;s.querySelectorAll("li").forEach(function(l){var ok=l.dataset.s.indexOf(v)>-1;l.style.display=ok?"":"none";if(ok)h++});s.style.display=h?"":"none";if(h)any=true});
+document.getElementById("empty").style.display=any?"none":"block"});
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){c.querySelectorAll("a").forEach(function(a){var on=a.dataset.id===x.target.id;a.classList.toggle("on",on);if(on)a.scrollIntoView({block:"nearest",inline:"center"})})}})},{rootMargin:"-30% 0px -60% 0px"});
+m.querySelectorAll("section").forEach(function(s){io.observe(s)});
+</script>
+</body>
+</html>
